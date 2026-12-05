@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dk MASTER</title>
-<meta name="description" content="Analog-style tone shaping in your DAW. AU and VST3 for Mac, plus system-wide audio on Windows.">
+<meta name="description" content="Free analog-style tone shaping for your DAW. AU and VST3 for Mac, and VST3 for Windows.">
 <meta property="og:title" content="dk MASTER">
 <meta property="og:description" content="Drive, EQ, HF compression, stereo image and output texture. Free AU and VST3 for Mac.">
-<meta property="og:image" content="https://producer-dk.github.io/dk-master-releases/icon-256.png">
+<meta property="og:image" content="https://producer-dk.github.io/dk-master-releases/dk-master-plugin.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.png">
 <style>
@@ -61,6 +61,16 @@
   .notice ol { margin: 8px 0 0; padding-left: 20px; }
   .notice .why { color: var(--muted); font-size: 13.5px; margin: 8px 0 0; }
 
+  .plugin-preview {
+    margin: 34px auto 0;
+    border: 1px solid rgba(255, 190, 170, .28);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--bg0);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .45);
+  }
+  .plugin-preview img { display: block; width: 100%; height: auto; }
+
   .flow { text-align: center; color: var(--muted); font-size: 15px; margin: 34px 0 0; }
   .flow b { color: var(--text); font-weight: 600; }
 
@@ -104,7 +114,7 @@
   <section class="hero">
     <img class="icon" src="icon-256.png" alt="dk MASTER icon">
     <h1 data-t="title">Analog-style mastering color</h1>
-    <p class="sub" data-t="sub">Drive, EQ, HF compression, stereo image and output texture for your DAW and Windows system audio.</p>
+    <p class="sub" data-t="sub">Drive, EQ, HF compression, stereo image and output texture for your DAW.</p>
 
     <div class="cta">
       <!-- Filled in by the script for the visitor's OS; this is the no-script fallback. -->
@@ -126,11 +136,16 @@
     </div>
   </section>
 
-  <p class="flow" data-t-html="flow"><b>DAW or Windows system audio</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>your speakers / headphones</b></p>
+  <figure class="plugin-preview">
+    <img src="dk-master-plugin.png" width="1372" height="612" decoding="async"
+         alt="dk MASTER plug-in panel with Drive, EQ, HF Comp, Stereo Image and output meters">
+  </figure>
+
+  <p class="flow" data-t-html="flow"><b>DAW audio</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>your speakers / headphones</b></p>
 
   <section class="features">
-    <div class="card"><h3 data-t="f1t">Windows system audio</h3><p data-t="f1">On Windows, shape the sound of music apps, video and games on the output you choose.</p></div>
-    <div class="card"><h3 data-t="f2t">DAW plug-ins</h3><p data-t="f2">Free AU and VST3 for Mac. The Windows installer includes VST3 and the Windows app.</p></div>
+    <div class="card"><h3 data-t="f1t">Analog-style processing</h3><p data-t="f1">Adjust drive, EQ, high-frequency compression, stereo image and output texture.</p></div>
+    <div class="card"><h3 data-t="f2t">DAW plug-ins</h3><p data-t="f2">Free AU and VST3 for Mac and VST3 for Windows, for use in a compatible DAW.</p></div>
     <div class="card"><h3 data-t="f3t">Instant A/B</h3><p data-t="f3">Compare with BYPASS and recall four saved settings.</p></div>
   </section>
 
@@ -140,7 +155,7 @@
       <div class="platform" id="p-mac">
         <h3>macOS <span class="tag" data-t="yours" hidden>Your computer</span></h3>
         <ul>
-          <li data-t="m1">macOS 27.0 or later, Apple Silicon (M1 or later)</li>
+          <li data-t="m1">macOS 14.2 or later, Apple Silicon (M1 or later)</li>
           <li data-t="m2">Open the .pkg and follow the installer.</li>
           <li data-t="m3">Installs the AU and VST3 plug-ins for use in a compatible DAW.</li>
         </ul>
@@ -153,10 +168,10 @@
         <ul>
           <li data-t="w1">Windows 10 / 11, 64-bit (x64 and ARM PCs)</li>
           <li data-t="w2">The installer picks the right version for your PC.</li>
-          <li data-t="w3">Installs the app and the VST3 plug-in.</li>
+          <li data-t="w3">Installs the VST3 plug-in for use in a compatible DAW.</li>
         </ul>
         <div class="row">
-          <a class="btn ghost" href="https://github.com/producer-dk/dk-master-releases/releases/latest/download/dk-master-windows-setup.exe" data-t="dlWin">Download for Windows (.exe)</a>
+          <a class="btn ghost" href="https://github.com/producer-dk/dk-master-releases/releases/latest/download/dk-master-windows-setup.exe" data-t="dlWin">Download Windows VST3 (.exe)</a>
         </div>
       </div>
     </div>
@@ -187,48 +202,48 @@
     en: {
       htmlTitle: 'dk MASTER: AU and VST3',
       title: 'Analog-style mastering color',
-      sub: 'Drive, EQ, HF compression, stereo image and output texture for your DAW and Windows system audio.',
-      dlAll: 'Download', dlMacMain: 'Download Mac AU / VST3', dlWinMain: 'Download for Windows',
-      reqMac: 'macOS 27.0 or later · Apple Silicon',
+      sub: 'Drive, EQ, HF compression, stereo image and output texture for your DAW.',
+      dlAll: 'Download', dlMacMain: 'Download Mac AU / VST3', dlWinMain: 'Download Windows VST3',
+      reqMac: 'macOS 14.2 or later · Apple Silicon',
       reqWin: 'Windows 10 / 11 · x64 and ARM',
-      otherMac: 'Using Windows? <a href="' + WIN + '">Download for Windows</a>',
+      otherMac: 'Using Windows? <a href="' + WIN + '">Download Windows VST3</a>',
       otherWin: 'Using a Mac? <a href="' + MAC + '">Download Mac AU / VST3</a>',
       mobile: 'Open this page on your Mac or Windows computer to download dk MASTER.',
       ssTitle: 'If "Windows protected your PC" appears',
       ss1: 'Click <b>More info</b>.', ss2: 'Click <b>Run anyway</b>.',
       ssWhy: "The installer isn't code-signed yet, so Windows shows this for new apps.",
-      flow: '<b>DAW or Windows system audio</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>your speakers / headphones</b>',
-      f1t: 'Windows system audio', f1: 'On Windows, shape the sound of music apps, video and games on the output you choose.',
-      f2t: 'DAW plug-ins', f2: 'Free AU and VST3 for Mac. The Windows installer includes VST3 and the Windows app.',
+      flow: '<b>DAW audio</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>your speakers / headphones</b>',
+      f1t: 'Analog-style processing', f1: 'Adjust drive, EQ, high-frequency compression, stereo image and output texture.',
+      f2t: 'DAW plug-ins', f2: 'Free AU and VST3 for Mac and VST3 for Windows, for use in a compatible DAW.',
       f3t: 'Instant A/B', f3: 'Compare with BYPASS and recall four saved settings.',
       dlHead: 'Download', yours: 'Your computer',
-      m1: 'macOS 27.0 or later, Apple Silicon (M1 or later)', m2: 'Open the .pkg and follow the installer.', m3: 'Installs the AU and VST3 plug-ins for use in a compatible DAW.',
-      w1: 'Windows 10 / 11, 64-bit (x64 and ARM PCs)', w2: 'The installer picks the right version for your PC.', w3: 'Installs the app and the VST3 plug-in.',
-      dlMac: 'Download Mac AU / VST3 (.pkg)', dlWin: 'Download for Windows (.exe)',
+      m1: 'macOS 14.2 or later, Apple Silicon (M1 or later)', m2: 'Open the .pkg and follow the installer.', m3: 'Installs the AU and VST3 plug-ins for use in a compatible DAW.',
+      w1: 'Windows 10 / 11, 64-bit (x64 and ARM PCs)', w2: 'The installer picks the right version for your PC.', w3: 'Installs the VST3 plug-in for use in a compatible DAW.',
+      dlMac: 'Download Mac AU / VST3 (.pkg)', dlWin: 'Download Windows VST3 (.exe)',
       allFiles: 'All files and checksums (GitHub Releases)',
       credit: 'Produced by Producer dk', contact: 'Contact', version: 'v'
     },
     ko: {
       htmlTitle: 'dk MASTER: AU·VST3',
       title: '아날로그 감각의 마스터링 컬러',
-      sub: 'DAW와 Windows 시스템 오디오에서 드라이브, EQ, 고역 압축과 스테레오 이미지를 조절하세요.',
-      dlAll: '다운로드', dlMacMain: 'Mac AU·VST3 다운로드', dlWinMain: 'Windows용 다운로드',
-      reqMac: 'macOS 27.0 이상 · Apple Silicon',
+      sub: 'DAW에서 드라이브, EQ, 고역 압축, 스테레오 이미지와 출력 텍스처를 조절하세요.',
+      dlAll: '다운로드', dlMacMain: 'Mac AU·VST3 다운로드', dlWinMain: 'Windows VST3 다운로드',
+      reqMac: 'macOS 14.2 이상 · Apple Silicon',
       reqWin: 'Windows 10 / 11 · 일반 PC와 ARM PC',
-      otherMac: 'Windows를 쓰시나요? <a href="' + WIN + '">Windows용 다운로드</a>',
+      otherMac: 'Windows를 쓰시나요? <a href="' + WIN + '">Windows VST3 다운로드</a>',
       otherWin: 'Mac을 쓰시나요? <a href="' + MAC + '">Mac AU·VST3 다운로드</a>',
       mobile: 'Mac 또는 Windows 컴퓨터에서 이 페이지를 열어 dk MASTER를 받으세요.',
       ssTitle: '"Windows의 PC 보호" 창이 뜨면',
       ss1: '<b>추가 정보</b>를 누릅니다.', ss2: '<b>실행</b>을 누릅니다.',
       ssWhy: '설치 파일에 아직 코드 서명이 없어서 Windows가 새 앱에 보여 주는 안내입니다.',
-      flow: '<b>DAW 또는 Windows 시스템 오디오</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>스피커 / 헤드폰</b>',
-      f1t: 'Windows 시스템 오디오', f1: 'Windows에서는 음악 앱, 영상, 게임의 소리까지 출력 장치에 맞춰 조절할 수 있습니다.',
-      f2t: 'DAW 플러그인', f2: 'Mac용 AU·VST3를 무료로 제공합니다. Windows 설치 파일에는 VST3와 Windows 앱이 들어 있습니다.',
+      flow: '<b>DAW 오디오</b> → Drive → EQ → HF Comp → Stereo Image → Output → <b>스피커 / 헤드폰</b>',
+      f1t: '아날로그 스타일 프로세싱', f1: '드라이브, EQ, 고역 압축, 스테레오 이미지와 출력 텍스처를 조절합니다.',
+      f2t: 'DAW 플러그인', f2: '호환 DAW에서 쓸 수 있는 Mac용 AU·VST3와 Windows용 VST3를 무료로 제공합니다.',
       f3t: '바로 비교', f3: 'BYPASS로 소리를 비교하고 설정 슬롯 네 개를 불러올 수 있습니다.',
       dlHead: '다운로드', yours: '이 컴퓨터',
-      m1: 'macOS 27.0 이상, Apple Silicon (M1 이상)', m2: '.pkg를 열고 설치 안내를 따릅니다.', m3: '호환 DAW에서 쓰는 AU·VST3 플러그인을 설치합니다.',
-      w1: 'Windows 10 / 11, 64비트 (일반 PC와 ARM PC)', w2: '설치 프로그램이 PC에 맞는 버전을 알아서 설치합니다.', w3: '앱과 VST3 플러그인이 설치됩니다.',
-      dlMac: 'Mac AU·VST3 다운로드 (.pkg)', dlWin: 'Windows용 다운로드 (.exe)',
+      m1: 'macOS 14.2 이상, Apple Silicon (M1 이상)', m2: '.pkg를 열고 설치 안내를 따릅니다.', m3: '호환 DAW에서 쓰는 AU·VST3 플러그인을 설치합니다.',
+      w1: 'Windows 10 / 11, 64비트 (일반 PC와 ARM PC)', w2: '설치 프로그램이 PC에 맞는 버전을 알아서 설치합니다.', w3: '호환 DAW에서 쓰는 VST3 플러그인을 설치합니다.',
+      dlMac: 'Mac AU·VST3 다운로드 (.pkg)', dlWin: 'Windows VST3 다운로드 (.exe)',
       allFiles: '모든 파일과 체크섬 (GitHub Releases)',
       credit: 'Produced by Producer dk', contact: '문의', version: 'v'
     }
